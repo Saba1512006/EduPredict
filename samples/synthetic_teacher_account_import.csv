@@ -1,0 +1,3 @@
+full_name,email,temporary_password,employee_id,department,primary_subject,assigned_classes,contact_number,start_date,profile_notes,notify_predictions,notify_students,notify_system
+Synthetic Teacher One,synthetic.teacher.one@example.invalid,DemoTeacher@2026,T-SYN-001,Computer Science,,,,2026-01-10,Synthetic demonstration account only,true,true,true
+Synthetic Teacher Two,synthetic.teacher.two@example.invalid,DemoTeacher@2026,T-SYN-002,Software Engineering,,,,2026-01-11,Synthetic demonstration account only,true,true,true

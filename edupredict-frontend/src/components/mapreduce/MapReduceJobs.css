@@ -1,0 +1,54 @@
+.mapreduce-layout { display: grid; gap: 20px; }
+.mapreduce-card { background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 16px; padding: 22px; box-shadow: 0 8px 24px rgba(15, 23, 42, .05); }
+.mapreduce-card-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.mapreduce-card h2 { margin: 4px 0 0; color: var(--text-primary); font-size: 1.2rem; }
+.mapreduce-eyebrow { color: var(--text-muted); font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.mapreduce-badge { display: inline-flex; align-items: center; border-radius: 999px; padding: 6px 11px; font-size: .75rem; font-weight: 800; text-transform: capitalize; white-space: nowrap; background: color-mix(in srgb, var(--primary) 12%, var(--bg-surface)); color: var(--primary-dark); }
+.mapreduce-badge.is-completed, .mapreduce-badge.is-hadoop { background: var(--status-low-bg); color: var(--status-low); }
+.mapreduce-badge.is-running, .mapreduce-badge.is-queued { background: var(--primary-light); color: var(--primary-dark); }
+.mapreduce-badge.is-failed, .mapreduce-badge.is-unavailable { background: var(--status-high-bg); color: var(--status-high); }
+.mapreduce-badge.is-local_simulation { background: var(--status-medium-bg); color: var(--status-medium); }
+.mapreduce-badge.is-legacy_unverified { background: var(--bg-hover); color: var(--text-muted); }
+.mapreduce-warning { display: flex; gap: 12px; padding: 14px; margin-bottom: 18px; border: 1px solid color-mix(in srgb, var(--status-medium) 45%, var(--border-color)); background: var(--status-medium-bg); color: var(--status-medium); border-radius: 12px; }
+.mapreduce-warning div { display: grid; gap: 3px; }
+.mapreduce-warning span { font-size: .86rem; }
+.mapreduce-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0; }
+.mapreduce-facts div { padding: 12px; background: var(--bg-hover); border-radius: 10px; min-width: 0; }
+.mapreduce-facts dt { color: var(--text-muted); font-size: .72rem; font-weight: 750; text-transform: uppercase; }
+.mapreduce-facts dd { margin: 5px 0 0; font-weight: 750; overflow-wrap: anywhere; }
+.mapreduce-reason, .mapreduce-help { color: var(--text-muted); font-size: .86rem; line-height: 1.5; }
+.mapreduce-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.mapreduce-form-grid label { display: grid; gap: 7px; font-weight: 750; font-size: .86rem; }
+.mapreduce-form-grid select { width: 100%; min-height: 42px; padding: 0 11px; border: 1px solid var(--border-color); border-radius: 9px; background: var(--bg-surface); color: var(--text-primary); }
+.mapreduce-table-wrap { overflow-x: auto; border: 1px solid var(--border-color); border-radius: 11px; }
+.mapreduce-table-wrap table { width: 100%; border-collapse: collapse; min-width: 760px; }
+.mapreduce-table-wrap th, .mapreduce-table-wrap td { text-align: left; padding: 12px 13px; border-bottom: 1px solid var(--border-color); font-size: .83rem; vertical-align: top; }
+.mapreduce-table-wrap th { background: var(--bg-hover); color: var(--text-muted); text-transform: uppercase; font-size: .7rem; letter-spacing: .04em; }
+.mapreduce-table-wrap tr:last-child td { border-bottom: 0; }
+.mapreduce-table-wrap td small { display: block; color: var(--text-muted); margin-top: 4px; }
+.mapreduce-paths { display: grid; gap: 10px; margin: 18px 0; }
+.mapreduce-paths div { display: grid; gap: 5px; }
+.mapreduce-paths span { color: var(--text-muted); font-size: .75rem; font-weight: 800; text-transform: uppercase; }
+.mapreduce-paths code { padding: 9px 11px; background: #0f172a; color: #e2e8f0; border-radius: 8px; overflow-wrap: anywhere; }
+.mapreduce-log { margin: 16px 0; }
+.mapreduce-log pre { max-height: 220px; overflow: auto; white-space: pre-wrap; padding: 13px; border-radius: 9px; background: #0f172a; color: #f8fafc; font-size: .78rem; }
+.mapreduce-log.is-error pre { border: 1px solid var(--status-high); }
+.mapreduce-output h3 { display: flex; align-items: center; gap: 7px; }
+.mapreduce-loading { min-height: 180px; display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--text-muted); }
+.mapreduce-runtime .mapreduce-warning { margin: 18px 0 0; }
+.mapreduce-permissions, .mapreduce-config, .mapreduce-dataset-summary, .mapreduce-evidence-block, .mapreduce-monitoring-card { margin-top: 16px; padding: 14px; border: 1px solid var(--border-color); border-radius: 11px; background: var(--bg-hover); }
+.mapreduce-permissions, .mapreduce-config { display: grid; gap: 7px; }
+.mapreduce-permissions span, .mapreduce-config span, .mapreduce-evidence-block p, .mapreduce-monitoring-card span { color: var(--text-muted); font-size: .84rem; line-height: 1.5; }
+.mapreduce-dataset-summary .mapreduce-facts { margin-bottom: 12px; }
+.mapreduce-monitoring-card { display: grid; grid-template-columns: minmax(180px, 1fr) repeat(3, minmax(120px, .7fr)); gap: 12px; align-items: center; }
+.mapreduce-monitoring-card > div { display: grid; gap: 7px; }
+.mapreduce-progress { display: flex; align-items: center; gap: 8px; min-width: 130px; }
+.mapreduce-progress progress { width: 110px; height: 9px; accent-color: var(--primary); }
+.mapreduce-progress span, .mapreduce-progress-empty { color: var(--text-muted); font-size: .76rem; white-space: nowrap; }
+.mapreduce-link-button { border: 0; padding: 0; background: transparent; color: var(--primary); font: inherit; font-weight: 750; cursor: pointer; text-align: left; }
+.mapreduce-link-button:hover { text-decoration: underline; }
+.mapreduce-evidence-block ul { display: grid; gap: 8px; padding-left: 20px; }
+.mapreduce-evidence-block li { display: flex; justify-content: space-between; gap: 12px; font-size: .82rem; }
+button:focus-visible, .mapreduce-card select:focus-visible { outline: 3px solid color-mix(in srgb, var(--primary) 35%, transparent); outline-offset: 2px; }
+@media (max-width: 900px) { .mapreduce-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .mapreduce-monitoring-card { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .mapreduce-card { padding: 16px; border-radius: 12px; } .mapreduce-card-heading, .mapreduce-warning { align-items: flex-start; } .mapreduce-form-grid, .mapreduce-facts, .mapreduce-monitoring-card { grid-template-columns: 1fr; } .mapreduce-runtime .mapreduce-card-heading { flex-direction: column; } .mapreduce-evidence-block li { flex-direction: column; } }

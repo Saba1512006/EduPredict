@@ -1,0 +1,99 @@
+/* src/styles/animations.css — Micro-animations & Skeleton Pulses */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    background-color: var(--bg-hover);
+  }
+  50% {
+    opacity: 0.6;
+    background-color: color-mix(in srgb, var(--primary-light) 40%, var(--bg-hover));
+  }
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--primary) 15%, transparent);
+  }
+  50% {
+    box-shadow: 0 4px 20px color-mix(in srgb, var(--primary) 35%, transparent);
+  }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.fade-in-scale {
+  animation: fadeInScale 0.45s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.slide-right {
+  animation: slideRight 0.35s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.skeleton-pulse {
+  animation: pulse 1.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  border-radius: 6px;
+}
+
+.spinner-spin {
+  animation: spin 0.8s linear infinite;
+}
+
+.animate-glow {
+  animation: glowPulse 2s ease-in-out infinite;
+}
+
+.hover-lift {
+  transition: var(--transition-smooth);
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}

@@ -1,0 +1,632 @@
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-06-28T19:55:12.247176"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-06-29T13:00:31.865686"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-06-29T13:03:50.088182"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-06-29T13:57:28.327285"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-06-29T14:32:29.010619"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-06-29T14:32:48.793463"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-06-29T16:11:23.228896"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-06-29T17:42:08.805100"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-06-29T17:51:00.453368"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-06-29T17:51:11.841451"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account details for user ID: 3 (Student Self-Service).", "timestamp": "2026-06-29T20:31:22.358327"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account details for user ID: 3 (Student Self-Service).", "timestamp": "2026-06-29T20:34:31.852016"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account details for user ID: 3 (Student Self-Service).", "timestamp": "2026-06-29T20:34:35.993684"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account details for user ID: 3 (Student Self-Service).", "timestamp": "2026-06-29T20:34:50.558500"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account details for user ID: 3 (Student Self-Service).", "timestamp": "2026-06-29T20:37:17.236658"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account details for user ID: 3 (Student Self-Service).", "timestamp": "2026-06-29T20:37:19.657238"}
+{"user_email": "admin@edupredict.com", "action_type": "Onboard Student", "details": "Created student account for Saba Noor (saba@gmail.com) in Software Engineering.", "timestamp": "2026-06-29T20:59:12.098468"}
+{"user_email": "saba@gmail.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-06-29T21:00:21.768109"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-06-29T23:00:37.458125"}
+{"user_email": "admin@edupredict.com", "action_type": "Provision Teacher", "details": "Created teacher account for Saba Rajput (saba1@gmail.com) in Software Engineering.", "timestamp": "2026-06-29T23:01:51.787378"}
+{"user_email": "admin@edupredict.com", "action_type": "Onboard Student", "details": "Created student account for Ali  (ali@gmail.com) in Data Science.", "timestamp": "2026-06-29T23:48:07.479640"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account details for user ID: 6 (Ali w).", "timestamp": "2026-06-30T00:13:53.405981"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account details for user ID: 6 (Ali w).", "timestamp": "2026-06-30T00:13:55.587784"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account details for user ID: 6 (Ali w).", "timestamp": "2026-06-30T00:13:57.232581"}
+{"user_email": "admin@edupredict.com", "action_type": "Onboard Student", "details": "Created student account for Saba (saba11@gmail.com) in Software Engineering.", "timestamp": "2026-06-30T01:02:37.603376"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-06-30T12:30:07.898336"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-06-30T12:59:31.843592"}
+{"user_email": "admin@edupredict.com", "action_type": "Submit Hadoop Job", "details": "Hadoop Job job_20260630_816 (Test PySpark Ingestion) executed with status: Failed.", "timestamp": "2026-06-30T12:59:45.357672"}
+{"user_email": "admin@edupredict.com", "action_type": "Test Restore Verification", "details": "Initiated SQLite database backup parity verification test.", "timestamp": "2026-06-30T12:59:55.767866"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-06-30T18:38:02.222941"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-06-30T18:38:59.777584"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-06-30T23:56:26.181789"}
+{"user_email": "admin@edupredict.com", "action_type": "Enroll Student", "details": "Enrolled student ST1001 in course CS-302 for semester SEM-03.", "timestamp": "2026-06-30T23:56:45.105419"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-01T00:00:44.689384"}
+{"user_email": "admin@edupredict.com", "action_type": "Enroll Student", "details": "Enrolled student ST1001 in course CS-302 for semester 2025-SPRING.", "timestamp": "2026-07-01T00:01:01.062403"}
+{"user_email": "admin@edupredict.com", "action_type": "Update Enrollment Grade", "details": "Updated enrollment ID 5 grade to A and status to Cleared.", "timestamp": "2026-07-01T00:01:09.477426"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-01T18:07:51.634546"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-01T18:43:37.747201"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-01T20:02:18.338892"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-03T22:28:06.424414"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-03T22:28:41.642291"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-03T22:29:08.215009"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-05T14:55:47.039021"}
+{"user_email": "analyst@edupredict.com", "action_type": "Compliance Export Action", "details": "User successfully exported csv report on: 'Exported CS Student Risk Evaluation Profile' with 12 records.", "timestamp": "2026-07-05T14:55:55.305582"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-05T15:55:59.531187"}
+{"user_email": "analyst@edupredict.com", "action_type": "Compliance Export Action", "details": "User successfully exported csv report on: 'Exported CS Student Risk Evaluation Profile' with 12 records.", "timestamp": "2026-07-05T15:56:07.818759"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-08T12:45:15.083454"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-08T12:47:01.540439"}
+{"user_email": "analyst@edupredict.com", "action_type": "Compliance Export Action", "details": "User successfully exported csv report on: 'Exported CS Student Risk Evaluation Profile' with 12 records.", "timestamp": "2026-07-08T12:47:09.795162"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-08T13:56:48.451114"}
+{"user_email": "admin@edupredict.com", "action_type": "Submit Hadoop Job", "details": "Hadoop Job job_20260630_864 (PySpark Dropout Prediction AnalysisMapReduce Attendance Aggregator) executed with status: Failed.", "timestamp": "2026-07-08T14:03:00.175049"}
+{"user_email": "admin@edupredict.com", "action_type": "Train ML Model", "details": "Trained new model version: v1.3.0. Accuracy: 0.87.", "timestamp": "2026-07-08T14:06:36.627669"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-08T14:09:26.352708"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-08T14:47:25.071205"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-08T14:47:48.623752"}
+{"user_email": "analyst@edupredict.com", "action_type": "Compliance Export Action", "details": "User successfully exported csv report on: 'Exported CS Student Risk Evaluation Profile' with 12 records.", "timestamp": "2026-07-08T14:47:54.884242"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-08T14:49:36.444339"}
+{"user_email": "analyst@edupredict.com", "action_type": "Compliance Export Action", "details": "User successfully exported csv report on: 'Exported CS Student Risk Evaluation Profile' with 12 records.", "timestamp": "2026-07-08T14:49:42.679341"}
+{"user_email": "usman@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-08T14:50:42.649509"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-08T14:51:45.912615"}
+{"user_email": "admin@edupredict.com", "action_type": "Onboard Student", "details": "Created student account for Test Student (teststudent@edupredict.com) in Software Engineering.", "timestamp": "2026-07-08T14:53:55.282276"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-08T14:54:48.044248"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-08T22:26:16.555353"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-08T22:27:47.937116"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-08T22:30:07.233344"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-08T22:35:12.680990"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-08T22:37:23.322016"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-08T22:43:45.818661"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-13T18:50:29.182576"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-13T18:50:35.885170"}
+{"user_email": "analyst@edupredict.com", "action_type": "Compliance Export Action", "details": "User successfully exported csv report on: 'Exported CS Student Risk Evaluation Profile' with 12 records.", "timestamp": "2026-07-13T18:50:41.943433"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-13T18:57:01.248509"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T06:34:54.784704"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T06:36:29.477999"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T07:48:03.989936+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T07:56:21.747695+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T07:56:57.658932+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T07:58:27.589194+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T08:29:15.901076+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T08:29:16.058748+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T08:29:16.215699+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T08:29:16.371890+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T08:29:16.574286+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T08:29:16.733063+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T08:29:16.888489+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T08:29:17.044591+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T08:29:17.233440+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T08:29:17.390645+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T08:29:17.544834+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T08:29:17.711989+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T08:29:17.896643+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T08:29:18.051598+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T08:29:18.208750+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T08:29:18.364774+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T08:29:18.550265+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T08:29:18.706828+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T08:29:18.865750+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T08:29:19.020112+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T08:29:19.227054+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T08:29:19.383055+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T08:29:19.538544+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T08:29:19.696039+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T08:29:21.927371+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T08:29:22.663630+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T08:29:22.828223+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T08:29:22.994686+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T08:36:48.541063+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T08:36:48.721292+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T08:36:48.897745+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T08:36:49.072515+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T09:01:03.793512+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T09:01:26.523053+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T09:03:14.517194+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T09:07:11.112756+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T09:09:44.670373+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T09:10:35.386911+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T10:48:21.996733+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-14T10:48:33.180083+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T10:49:22.905282+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-14T10:50:11.367020+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T10:50:29.016085+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T10:54:54.551836+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T11:24:21.676906+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T11:36:45.486331+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T11:36:45.942746+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T11:36:46.396966+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T11:37:25.495204+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T11:37:25.975549+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T11:37:26.465189+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T11:53:08.362430+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T11:56:16.073052+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T14:34:51.436781+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T14:37:08.242888+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T14:37:40.314856+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T14:39:11.954065+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T14:41:01.800988+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T14:41:02.041004+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T14:41:02.263847+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T14:41:02.502456+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T17:16:35.355865+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T17:16:35.605002+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T17:16:35.823163+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T17:28:04.500067+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T17:31:11.882522+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T17:31:12.400789+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T17:31:24.270318+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T18:08:34.257817+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T18:08:34.464101+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T18:08:34.678050+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T18:20:07.588112+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T18:20:07.791899+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T18:20:07.998256+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T18:24:22.055435+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T18:28:01.277247+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T18:30:27.684386+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T18:35:20.001090+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T18:58:46.221357+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T18:58:46.447461+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T18:58:46.666760+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T18:58:46.879146+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T19:07:06.465587+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T19:08:43.548508+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T19:13:28.984503+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T19:15:31.759012+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T19:15:31.994460+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T19:15:32.220672+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T19:15:32.466178+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T19:35:53.399260+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T19:35:53.705752+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T19:35:53.960233+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T19:35:54.179287+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T19:38:49.573147+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T19:39:25.259557+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T19:39:53.975663+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T19:40:24.740982+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T19:42:35.803276+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T19:42:36.187677+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T19:42:36.515930+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T19:42:36.849287+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-14T20:09:04.269014+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-14T20:13:29.635486+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-14T20:13:39.230258+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-14T20:14:42.006781+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-14T20:14:50.133721+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-14T20:19:49.302943+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T20:19:58.209539+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-14T20:23:04.499080+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-14T20:23:05.671516+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-14T20:23:14.207275+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-15T13:19:20.211083+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-15T20:15:43.782192+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-15T20:26:28.764920+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-15T20:29:34.193043+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-15T20:30:41.002251+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-15T20:30:54.314418+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-15T20:33:35.296175+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-15T20:33:46.993096+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-15T20:34:36.852949+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-15T20:34:48.899819+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-15T20:37:52.879075+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-15T20:38:52.760797+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-15T20:39:02.723080+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-15T20:39:27.725541+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-15T20:39:40.606923+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-15T20:39:57.196613+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-15T20:40:05.618162+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T16:24:34.883348+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Onboard Student", "details": "Created student account for UI Check Student (ui-check-student-1784219075195@edupredict.test) in Quality Assurance.", "timestamp": "2026-07-16T16:24:35.458121+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Provision Teacher", "details": "Created teacher account for UI Check Teacher (ui-check-teacher-1784219075195@edupredict.test) in Quality Assurance.", "timestamp": "2026-07-16T16:24:35.740657+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Provision Analyst", "details": "Created analyst account for UI Check Analyst (ui-check-analyst-1784219075195@edupredict.test).", "timestamp": "2026-07-16T16:24:36.008189+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account details for user ID: 10 (UI Check Student Edited) role: student.", "timestamp": "2026-07-16T16:24:36.271785+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account details for user ID: 11 (UI Check Teacher Edited) role: faculty_teacher.", "timestamp": "2026-07-16T16:24:36.333818+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account details for user ID: 12 (UI Check Analyst Edited) role: analyst.", "timestamp": "2026-07-16T16:24:36.390955+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Decommission User", "details": "Deleted user account: UI Check Student Edited (ui-check-student-1784219075195@edupredict.test).", "timestamp": "2026-07-16T16:24:36.451982+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Decommission User", "details": "Deleted user account: UI Check Teacher Edited (ui-check-teacher-1784219075195@edupredict.test).", "timestamp": "2026-07-16T16:24:36.505498+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Decommission User", "details": "Deleted user account: UI Check Analyst Edited (ui-check-analyst-1784219075195@edupredict.test).", "timestamp": "2026-07-16T16:24:36.565343+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T16:25:14.115244+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T16:25:30.226245+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-16T18:27:26.541458+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-16T18:27:52.530062+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T18:27:59.746172+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-16T18:29:31.718421+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-16T18:29:41.287840+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-16T18:32:26.469228+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-16T18:32:41.478565+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-16T18:35:54.659957+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T18:36:01.840603+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T19:17:28.168005+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T19:53:51.186464+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-16T19:53:51.479102+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-16T19:53:51.780087+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-16T19:53:52.065718+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T19:58:05.778091+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T20:13:23.350761+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Deactivate User", "details": "Deactivated account for Analyst Agent (analyst@edupredict.com); historical records were preserved.", "timestamp": "2026-07-16T20:15:30.891158+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Reactivate User", "details": "Reactivated account for Analyst Agent (analyst@edupredict.com); historical records were preserved.", "timestamp": "2026-07-16T20:16:25.738024+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T20:19:42.237247+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T20:52:52.650005+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T20:54:31.543505+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T20:56:50.140965+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T20:59:00.586045+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-16T21:01:21.744564+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T12:44:40.522332+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T15:20:39.242691+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T15:51:43.569796+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-17T15:51:43.981321+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-17T15:51:44.395231+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-17T15:51:44.829485+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T15:52:53.186865+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-17T15:52:53.621333+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-17T15:52:54.019112+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-17T15:52:54.435798+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T15:54:45.396984+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T17:05:51.988682+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-17T17:10:55.459522+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-17T17:11:04.583916+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-17T17:11:35.583473+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-17T17:11:45.344653+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T17:15:04.185344+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T17:21:47.568178+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T17:22:08.314906+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T17:25:18.832612+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T17:28:51.102082+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T17:31:02.501418+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-17T17:31:02.669628+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-17T17:31:02.832396+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T17:31:04.785976+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-17T17:31:04.945322+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-17T17:31:05.106242+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-17T17:31:05.265034+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T17:31:52.833337+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-17T17:31:53.008890+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-17T17:31:53.177471+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T17:31:55.269726+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-17T17:31:55.445521+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-17T17:31:55.625238+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-17T17:31:55.790225+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T17:35:04.394339+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T17:35:34.407365+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T18:18:49.611374+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T18:39:51.426297+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T20:22:20.593288+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-17T20:24:29.793008+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-17T20:24:43.655851+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-17T20:24:52.932851+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-17T20:25:00.781932+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-17T20:25:37.529752+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-17T20:25:43.829309+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-17T20:26:04.603863+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T20:29:36.548071+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T20:59:30.152037+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-17T20:59:30.339280+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-17T20:59:30.517219+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T21:02:02.835090+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T21:02:26.746629+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T21:04:07.454611+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T21:05:46.553898+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T21:06:32.377210+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-17T21:07:50.328243+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T06:58:10.888859+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:02:00.800436+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:03:13.527149+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-18T07:10:12.814400+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T07:10:58.822943+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:11:46.413645+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-18T07:13:52.959322+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:14:04.379357+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:14:11.631555+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:34:45.667866+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T07:34:45.837605+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T07:34:46.003326+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T07:34:46.164140+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:34:48.675018+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T07:34:48.835523+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T07:34:48.995306+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:40:32.298061+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T07:40:39.836904+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:41:05.335907+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:42:37.512574+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T07:42:37.679137+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T07:42:37.848854+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:42:39.842888+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T07:42:40.004625+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T07:42:40.174938+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T07:42:40.341578+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:43:47.146335+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:45:09.795732+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T07:45:09.954447+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T07:45:10.113803+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:46:04.438371+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:48:45.312446+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:50:35.944409+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:51:54.025720+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:54:22.223858+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T07:54:22.401530+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T07:54:22.575865+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:54:24.520771+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T07:54:24.684706+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T07:54:24.846052+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T07:54:25.015249+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:56:05.777125+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T07:56:12.992429+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:57:01.742386+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T07:57:47.567739+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-18T07:58:29.811784+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:58:44.473052+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T07:58:56.386725+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T08:31:26.595414+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T08:31:26.778588+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T08:31:26.949240+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T08:37:14.213562+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T08:41:25.700139+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T08:41:25.882334+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T08:41:26.056455+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T08:41:28.002126+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T08:41:28.172330+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T08:41:28.338727+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T08:41:28.524609+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T08:43:37.267329+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T08:43:37.443169+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T08:43:37.623248+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T08:47:53.649766+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-18T09:15:45.450658+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T09:16:00.984559+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-18T09:16:32.451134+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T09:23:28.535115+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T09:24:14.280385+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-18T09:24:48.019180+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T18:35:30.629609+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T18:35:30.836623+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T18:35:31.035780+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T18:35:31.205360+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T18:36:48.615341+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T18:36:48.802764+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T18:36:48.989936+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T18:36:49.155708+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T18:45:57.537856+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T18:45:57.780215+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T18:45:57.971682+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T18:45:58.200025+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T19:01:14.461138+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T19:01:14.616278+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T19:01:14.769457+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T19:01:14.925535+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T19:04:03.966199+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T19:04:04.119670+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T19:04:04.270214+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T19:04:04.420205+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T19:04:15.306824+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T19:04:15.458776+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T19:04:15.609576+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T19:04:15.760383+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T19:04:22.503279+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T19:04:22.662083+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T19:04:22.819997+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T19:04:29.962355+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T19:04:30.121393+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T19:04:30.279671+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T19:04:37.249649+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T19:04:37.407369+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T19:04:37.564964+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T19:04:37.720750+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T19:05:19.647145+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T19:05:19.797195+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T19:05:19.947190+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T19:05:20.097893+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T19:05:32.644129+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T19:05:32.798330+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T19:05:32.955136+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T20:08:52.251600+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T20:08:52.488411+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T20:08:52.704335+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T20:16:27.117462+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T20:16:27.292182+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T20:16:27.470573+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T20:16:27.642898+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T20:21:40.820496+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T21:09:14.504645+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T21:09:14.823931+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T21:09:15.074460+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T21:09:15.308418+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T21:11:18.642166+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T21:11:18.940846+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T21:11:19.213363+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T21:11:19.479629+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T21:17:46.391754+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T21:17:46.671725+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T21:17:46.921364+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T21:17:47.170999+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T21:17:48.998131+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T21:17:49.212018+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T21:17:49.432391+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T21:17:51.583995+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T21:17:51.788786+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T21:17:52.008777+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-18T21:29:35.857909+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-18T21:34:45.913332+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-18T21:34:50.401539+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-18T21:34:50.765871+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T09:17:42.643202+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T09:23:12.206748+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T09:24:00.357821+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T09:24:36.481234+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-19T09:24:57.382276+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T09:25:42.649416+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T09:25:57.160294+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T13:13:36.701153+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T13:15:00.054465+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T13:15:25.856994+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T13:16:21.235399+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-19T13:16:25.359510+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T13:17:03.751447+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T13:17:07.871448+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:15:23.291432+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:19:21.365364+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:19:32.079818+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:21:47.332968+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:36:36.455734+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:36:57.675029+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:37:13.456810+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:38:28.480387+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:39:01.782945+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:39:26.197231+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:39:42.082143+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:40:07.098903+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:40:54.297845+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:41:32.579405+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:41:55.158192+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:49:07.371602+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:49:16.207315+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:49:52.057057+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:50:14.610481+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:50:48.529911+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T15:51:09.489655+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T16:50:09.977302+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T16:54:31.373278+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T16:54:59.094270+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T16:55:49.003143+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-19T16:55:56.509318+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T16:56:03.428048+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T16:56:23.385842+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T16:56:30.309604+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-19T16:56:37.251094+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T16:56:44.166536+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T16:59:26.167937+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T17:01:31.332065+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T17:01:50.643036+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T17:03:57.715735+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T17:05:54.380575+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T17:06:30.453993+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-19T17:08:48.667701+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T17:11:21.793375+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T17:25:34.015516+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T17:25:53.797650+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T17:26:00.580109+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T17:26:34.578751+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T17:34:10.675138+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T17:35:37.794196+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T17:37:45.054385+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T17:52:25.479200+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Update User Profile", "details": "Updated account USER-000002 for Faculty Teacher (teacher@edupredict.com); role: faculty_teacher.", "timestamp": "2026-07-19T17:52:33.470714+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Upload User Photo", "details": "Admin uploaded profile picture for user ID 2 (faculty_teacher).", "timestamp": "2026-07-19T17:52:40.291013+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T17:52:54.006951+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T17:52:55.837926+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T17:53:03.332237+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T17:53:32.073363+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T17:53:45.169240+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T17:54:04.177273+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T17:54:12.781858+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T17:55:16.540143+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T17:58:58.831914+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T17:59:05.022775+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T18:05:23.394102+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Update Own Profile", "details": "Updated safe fields on the signed-in account profile.", "timestamp": "2026-07-19T18:05:34.027238+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T18:06:47.771771+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T18:06:58.440168+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-19T18:06:59.107569+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T18:07:10.212216+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T18:07:21.321311+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Update Own Profile", "details": "Updated safe fields on the signed-in account profile.", "timestamp": "2026-07-19T18:07:29.989210+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T18:07:43.553700+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-19T18:07:54.739774+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T18:08:05.828928+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T18:08:17.074441+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Update Own Profile", "details": "Updated safe fields on the signed-in account profile.", "timestamp": "2026-07-19T18:08:25.864111+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T18:08:30.662916+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T18:08:42.767958+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T18:09:19.397378+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T18:11:39.858383+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T18:17:54.056679+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-19T18:20:55.105524+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-19T18:21:21.147608+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T18:22:19.247780+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-19T18:22:28.796686+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T18:23:51.990513+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T19:26:35.223741+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Onboard Student", "details": "Created student account for Saba Noor (saba@gmail.com) in Software Engineering.", "timestamp": "2026-07-19T19:35:05.559072+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T19:35:41.058545+00:00"}
+{"user_email": "saba@gmail.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-19T19:35:55.441486+00:00"}
+{"user_email": "saba@gmail.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T19:37:36.835305+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T19:37:48.980244+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Create Department", "details": "Created department Business Administration (BBA).", "timestamp": "2026-07-19T19:40:14.531810+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Provision Teacher", "details": "Created teacher account for Saba (sabar@gmail.com) in Software Engineering.", "timestamp": "2026-07-19T19:51:47.780867+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T19:52:04.744646+00:00"}
+{"user_email": "sabar@gmail.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-19T19:52:31.257316+00:00"}
+{"user_email": "sabar@gmail.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T19:59:00.758804+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-19T19:59:21.792258+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-19T20:20:35.605828+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-19T20:20:50.003111+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-20T11:15:21.090469+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T11:45:52.956443+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T11:49:30.732371+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T11:53:38.473657+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-20T11:53:56.132418+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:03:47.376557+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:04:26.937146+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:05:44.042621+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:05:48.832010+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:06:18.037936+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:07:36.198583+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Create Subject", "details": "Created subject Test Marketing Fundamentals (BBA-201) in department BBA.", "timestamp": "2026-07-20T12:07:44.813163+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Update Subject", "details": "Updated subject Test Marketing Fundamentals (Updated) (BBA-201).", "timestamp": "2026-07-20T12:07:57.626066+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Deactivate Subject", "details": "Deactivated subject Test Marketing Fundamentals (Updated) (BBA-201).", "timestamp": "2026-07-20T12:08:10.391188+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Reactivate Subject", "details": "Reactivated subject Test Marketing Fundamentals (Updated) (BBA-201).", "timestamp": "2026-07-20T12:08:18.987684+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:09:54.770474+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Create Class Section", "details": "Created class section BBA-201 Section A (2025-SPRING).", "timestamp": "2026-07-20T12:10:03.361777+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Deactivate Class Section", "details": "Deactivated class section id 6.", "timestamp": "2026-07-20T12:10:16.143061+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Reactivate Class Section", "details": "Reactivated class section id 6.", "timestamp": "2026-07-20T12:10:24.706349+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Update Class Section", "details": "Updated class section BBA-201 Section A (2025-SPRING).", "timestamp": "2026-07-20T12:10:33.573348+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:21:07.609439+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:27:00.137892+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:27:27.537569+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:32:05.584290+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:37:42.666453+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Create Subject", "details": "Created subject Software Testing and QA (SE-410) in department SE.", "timestamp": "2026-07-20T12:38:56.346906+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Create Class Section", "details": "Created class section SE-410 Section A (2025-SPRING).", "timestamp": "2026-07-20T12:40:31.698822+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:49:00.247196+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Update Subject", "details": "Updated subject Distributed Database Systems (CS-310).", "timestamp": "2026-07-20T12:49:57.497383+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Update Subject", "details": "Updated subject Distributed Database Systems (CS-310).", "timestamp": "2026-07-20T12:50:31.944696+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T12:53:16.687981+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Provision Teacher", "details": "Created teacher account for Test Teacher Live (test-teacher-live@example.test) in Computer Science.", "timestamp": "2026-07-20T12:54:13.042710+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Update Class Section", "details": "Updated class section CS-302 Section A (2025-SPRING).", "timestamp": "2026-07-20T12:55:54.450767+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Update Class Section", "details": "Updated class section CS-302 Section A (2025-SPRING).", "timestamp": "2026-07-20T12:56:34.721118+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T13:00:05.581366+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T13:19:35.635648+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T13:22:21.646109+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T13:23:54.665618+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Provision Teacher", "details": "Created teacher account for Photo Test Teacher (photo-test-teacher@example.test) in Computer Science.", "timestamp": "2026-07-20T13:27:08.811497+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Upload User Photo", "details": "Admin uploaded profile picture for user ID 16 (faculty_teacher).", "timestamp": "2026-07-20T13:27:17.389972+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Onboard Student", "details": "Created student account for Photo Test Student (photo-test-student@example.test) in Computer Science.", "timestamp": "2026-07-20T13:29:26.184575+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Upload User Photo", "details": "Admin uploaded profile picture for user ID 17 (student).", "timestamp": "2026-07-20T13:29:34.822007+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-20T16:33:14.640104+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-20T16:34:20.980278+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T16:35:35.687368+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T16:35:54.944006+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: faculty_teacher.", "timestamp": "2026-07-20T16:46:00.781949+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-20T16:52:52.275274+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-20T16:53:12.924889+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-20T16:53:49.961103+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-20T16:54:08.717671+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-20T16:54:46.904787+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-20T16:55:21.717977+00:00"}
+{"user_email": "teacher@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-20T16:57:23.126789+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-20T16:57:32.940161+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-20T17:00:53.152029+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T17:22:59.382741+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T17:35:28.876305+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T17:51:51.990951+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T17:58:51.668772+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T18:02:07.001620+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Deactivate User", "details": "Deactivated account for Saba Noor (saba@gmail.com); historical records were preserved. Reason: TEMPORARY", "timestamp": "2026-07-20T18:06:12.327134+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-20T18:06:28.412024+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T18:07:24.311581+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Deactivate User", "details": "Deactivated account for Student Self-Service (student@edupredict.com); historical records were preserved. Reason: www", "timestamp": "2026-07-20T18:08:12.544988+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-20T18:08:26.856670+00:00"}
+{"user_email": "student@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: student.", "timestamp": "2026-07-20T18:15:28.901775+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T18:20:02.465941+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Onboard Student", "details": "Created student account for Deactivation Test Student (deactivation-test@example.test) in Computer Science.", "timestamp": "2026-07-20T18:20:24.325976+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Deactivate User", "details": "Deactivated account for Deactivation Test Student (deactivation-test@example.test); historical records were preserved. Reason: Testing deactivated-login message.", "timestamp": "2026-07-20T18:20:38.814639+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T18:33:03.467132+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Provision Teacher", "details": "Created teacher account for Deactivation Test Teacher (deactivation-teacher-test@example.test) in Computer Science.", "timestamp": "2026-07-20T18:33:19.419738+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Onboard Student", "details": "Created student account for Deactivation Test Student (deactivation-student-test@example.test) in Computer Science.", "timestamp": "2026-07-20T18:33:34.680703+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Deactivate User", "details": "Deactivated account for Deactivation Test Teacher (deactivation-teacher-test@example.test); historical records were preserved. Reason: Testing teacher deactivated-login message.", "timestamp": "2026-07-20T18:33:49.199651+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Deactivate User", "details": "Deactivated account for Deactivation Test Student (deactivation-student-test@example.test); historical records were preserved. Reason: Testing student deactivated-login message.", "timestamp": "2026-07-20T18:33:49.507892+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T18:39:12.248079+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Provision Analyst", "details": "Created analyst account for Deactivation Test Analyst (deactivation-analyst-test@example.test).", "timestamp": "2026-07-20T18:39:27.863801+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Deactivate User", "details": "Deactivated account for Deactivation Test Analyst (deactivation-analyst-test@example.test); historical records were preserved. Reason: Testing analyst deactivated-login message.", "timestamp": "2026-07-20T18:39:42.733192+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T18:41:50.891575+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Deactivate User", "details": "Deactivated account for Deactivation Test Admin (deactivation-admin-test@example.test); historical records were preserved. Reason: Testing admin deactivated-login message.", "timestamp": "2026-07-20T18:42:18.683871+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: super_admin.", "timestamp": "2026-07-20T19:41:59.260801+00:00"}
+{"user_email": "admin@edupredict.com", "action_type": "Session logout", "details": "User ended the authenticated session and revoked existing tokens.", "timestamp": "2026-07-20T19:43:51.935040+00:00"}
+{"user_email": "analyst@edupredict.com", "action_type": "Session login", "details": "User successfully authenticated under role: analyst_agent.", "timestamp": "2026-07-20T19:48:40.923069+00:00"}

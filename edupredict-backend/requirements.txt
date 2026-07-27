@@ -1,0 +1,12 @@
+Flask
+flask-cors
+PyJWT
+SQLAlchemy>=2.0,<3.0
+pandas
+numpy
+scikit-learn
+scipy
+joblib
+openpyxl
+hdfs
+python-dotenv

@@ -1,0 +1,37 @@
+.audit-summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+.audit-summary article { background: var(--bg-surface); border: 1px solid var(--border-color); border-top: 3px solid var(--primary); border-radius: var(--card-radius); box-shadow: var(--shadow-sm); padding: 18px; min-width: 0; }
+.audit-summary span, .audit-summary small { color: var(--text-muted); display: block; }
+.audit-summary span { font-size: var(--fs-xs); font-weight: 800; letter-spacing: .035em; text-transform: uppercase; }
+.audit-summary strong { color: var(--text-primary); display: block; font-size: 1.7rem; margin: 8px 0 5px; overflow-wrap: anywhere; }
+.audit-summary strong.audit-summary__date { font-size: var(--fs-sm); line-height: 1.45; }
+.audit-summary small { font-size: var(--fs-xs); line-height: 1.45; }
+.audit-filters { align-items: end; display: grid; gap: 12px; grid-template-columns: minmax(260px, 1.6fr) minmax(170px, .65fr) minmax(150px, .55fr) auto; }
+.audit-filters label { color: var(--text-muted); display: grid; font-size: var(--fs-xs); font-weight: 750; gap: 7px; }
+.audit-filters input, .audit-filters select { background: var(--bg-main); border: 1px solid var(--border-color); border-radius: 8px; color: var(--text-primary); font: inherit; min-height: 42px; padding: 9px 11px; width: 100%; }
+.audit-filters__search > div { position: relative; }
+.audit-filters__search svg { color: var(--text-muted); left: 12px; pointer-events: none; position: absolute; top: 50%; transform: translateY(-50%); }
+.audit-filters__search input { padding-left: 38px; }
+.audit-filters input:focus-visible, .audit-filters select:focus-visible { border-color: var(--primary); outline: 3px solid color-mix(in srgb, var(--primary) 22%, transparent); outline-offset: 1px; }
+.audit-refresh-note, .audit-evidence-note { color: var(--text-muted); font-size: var(--fs-xs); line-height: 1.55; margin: 3px 0 0; }
+.audit-immutable-note { align-items: center; color: var(--primary-dark); display: inline-flex; font-size: var(--fs-xs); font-weight: 800; gap: 6px; }
+.audit-error { align-items: center; background: #fff1f2; border: 1px solid #fecdd3; border-radius: 9px; color: #9f1239; display: flex; justify-content: space-between; gap: 14px; padding: 12px 14px; }
+.audit-empty { color: var(--text-muted); padding: 38px 18px; text-align: center; }
+.audit-table-wrap { border: 1px solid var(--border-color); border-radius: 10px; overflow-x: auto; }
+.audit-table { border-collapse: collapse; min-width: 980px; width: 100%; }
+.audit-table th, .audit-table td { border-bottom: 1px solid var(--border-color); font-size: var(--fs-xs); padding: 12px 13px; text-align: left; vertical-align: top; }
+.audit-table th { background: var(--bg-hover); color: var(--text-muted); font-weight: 800; letter-spacing: .035em; text-transform: uppercase; }
+.audit-table tbody tr:hover { background: color-mix(in srgb, var(--primary-light) 30%, transparent); }
+.audit-table tbody tr:last-child td { border-bottom: 0; }
+.audit-table td > strong { color: var(--text-primary); display: block; }
+.audit-table td small { color: var(--text-muted); display: block; margin-top: 4px; }
+.audit-table td p { color: var(--text-muted); line-height: 1.5; margin: 5px 0 0; max-width: 420px; }
+.audit-category { border-radius: 999px; display: inline-flex; font-size: .68rem; font-weight: 850; padding: 5px 9px; white-space: nowrap; }
+.audit-category--identity { background: #e0f2fe; color: #075985; }
+.audit-category--academic { background: #ede9fe; color: #5b21b6; }
+.audit-category--data_pipeline { background: #dcfce7; color: #166534; }
+.audit-category--support { background: #fef3c7; color: #92400e; }
+.audit-category--system { background: var(--bg-hover); color: var(--text-muted); }
+.audit-pagination { align-items: center; display: flex; justify-content: space-between; gap: 14px; margin-top: 15px; }
+.audit-pagination span { color: var(--text-muted); font-size: var(--fs-xs); font-weight: 700; text-align: center; }
+@media (max-width: 1050px) { .audit-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } .audit-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .audit-summary, .audit-filters { grid-template-columns: 1fr; } .audit-filters button { width: 100%; } .audit-pagination { align-items: stretch; flex-direction: column; } .audit-pagination button { width: 100%; } }

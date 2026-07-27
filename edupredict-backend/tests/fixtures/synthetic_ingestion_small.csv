@@ -1,0 +1,5 @@
+ StudentID , Student Name ,email,age,gender,course,semester,previous_score,current_score,failed_courses,assignment_rate,attendance_rate,login_frequency,session_duration,engagement_score,financial_support,risk_target,retention_status
+FIX-001,Synthetic Learner One,fix-001@example.invalid,19,F,Computer Science,Semester 1,78,82,0,91,94,26,38,87,yes,retained,retained
+FIX-002,Synthetic Learner Two,fix-002@example.invalid,21,M,Software Engineering,Semester 3,64,59,2,73,76,12,18,61,no,dropout,not_retained
+FIX-002,Synthetic Duplicate,duplicate@example.invalid,22,M,Software Engineering,Semester 3,70,68,1,80,81,14,20,66,no,retained,retained
+FIX-003,Synthetic Invalid Percentage,fix-003@example.invalid,20,non-binary,Data Science,Semester 2,88,91,0,95,140,33,42,92,yes,retained,retained

@@ -1,0 +1,110 @@
+/* src/styles/tokens.css — loaded once, used everywhere */
+
+:root {
+  /* Brand Constants (PRESERVED - DO NOT CHANGE) */
+  --ep-teal:       #1D9E75;
+  --ep-teal-light: #E1F5EE;
+  --ep-teal-dark:  #0F6E56;
+  --ep-navy:       #16213e;
+
+  /* Role Identity (PRESERVED - DO NOT CHANGE) */
+  --role-admin:    #1D9E75;
+  --role-teacher:  #378ADD;
+  --role-student:  #7F77DD;
+  --role-analyst:  #BA7517;
+
+  /* Status Colors (PRESERVED - DO NOT CHANGE) */
+  --status-low:    #1D9E75;
+  --status-medium: #BA7517;
+  --status-high:   #D85A30;
+
+  /* Typography Scale */
+  --fs-xs:   12px;
+  --fs-sm:   13px;
+  --fs-base: 14px;
+  --fs-md:   15px;
+  --fs-lg:   17px;
+  --fs-xl:   19px;
+  --fs-2xl:  24px;
+  --fs-3xl:  30px;
+
+  /* Spacing Scale (8px base) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+
+  /* Layout Parameters */
+  --sidebar-w:     252px;
+  --sidebar-collapsed-w: 72px;
+  --header-h:      64px;
+  --content-max:   1280px;
+  --card-radius:   14px;
+  --ctrl-radius:   10px;
+  --ctrl-h:        40px;
+
+  /* Borders & Shadows - Premium updates */
+  --border-width:  1px;
+  --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 8px 24px rgba(17, 29, 54, 0.06);
+  --shadow-lg: 0 16px 40px rgba(17, 29, 54, 0.1);
+  --shadow-xl: 0 22px 52px rgba(17, 29, 54, 0.14);
+  --shadow-glow: 0 0 20px rgba(29, 158, 117, 0.15); /* Teal glow */
+
+  /* Light Theme Specifics (Default) */
+  --bg-main:         #f6f8f7;
+  --bg-surface:      #ffffff;
+  --bg-hover:        #edf1ef;
+  --text-main:       #334155;
+  --text-primary:    #0f172a;
+  --text-muted:      #64748b;
+  --text-success:    #10b981;
+  --text-warning:    #f59e0b;
+  --text-danger:     #ef4444;
+  --border-color:    #e2e8f0;
+  --accent-primary:  var(--ep-teal);
+  --accent-light:    var(--ep-teal-light);
+  --accent-dark:     var(--ep-teal-dark);
+  --primary:         var(--accent-primary);
+  --primary-light:   var(--accent-light);
+  --primary-dark:    var(--accent-dark);
+  --bg-card:         var(--bg-surface);
+  --surface:         var(--bg-surface);
+  --text-secondary:  var(--text-main);
+  --status-low-bg:   color-mix(in srgb, var(--status-low) 12%, var(--bg-surface));
+  --status-medium-bg: color-mix(in srgb, var(--status-medium) 12%, var(--bg-surface));
+  --status-high-bg:  color-mix(in srgb, var(--status-high) 12%, var(--bg-surface));
+  --glass-bg:        rgba(255, 255, 255, 0.75);
+  --glass-border:    rgba(255, 255, 255, 0.4);
+  --scrollbar-bg:    #e2e8f0;
+  --scrollbar-thumb: #cbd5e1;
+}
+
+/* Dark Theme Specifics */
+[data-theme="dark"] {
+  --bg-main:         #0a0f1d;
+  --bg-surface:      #121829;
+  --bg-hover:        #1c2538;
+  --text-main:       #cbd5e1;
+  --text-primary:    #f8fafc;
+  --text-muted:      #94a3b8;
+  --text-success:    #34d399;
+  --text-warning:    #fbbf24;
+  --text-danger:     #f87171;
+  --border-color:    #1e293b;
+  --primary:         color-mix(in srgb, var(--accent-primary) 78%, white);
+  --primary-light:   color-mix(in srgb, var(--accent-primary) 13%, var(--bg-surface));
+  --primary-dark:    color-mix(in srgb, var(--accent-primary) 72%, white);
+  --glass-bg:        rgba(18, 24, 41, 0.75);
+  --glass-border:    rgba(255, 255, 255, 0.05);
+  --scrollbar-bg:    #121829;
+  --scrollbar-thumb: #1e293b;
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.35);
+  --shadow-xl: 0 22px 52px rgba(0, 0, 0, 0.45);
+}

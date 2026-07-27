@@ -1,0 +1,42 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+edupredict-backend/.venv/
+
+# Frontend dependencies and generated build
+edupredict-frontend/node_modules/
+edupredict-frontend/dist/
+
+# Runtime data that must not be shipped as source
+*.log
+*.out.log
+*.err.log
+edupredict-backend/uploads/*
+edupredict-backend/local_hdfs_demo/
+edupredict-backend/backups/
+
+# Local databases and generated model/output artifacts
+*.db
+*.db-wal
+*.db-shm
+*.pkl
+verification_*.csv
+
+# Machine-local configuration and credential notes
+.env
+.env.local
+.env.*.local
+levelsSuper Admin admin@edupredict..txt
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# AI coding tool artifacts (must not ship in submission)
+.claude/
+.agents/
+.cursor/
+.windsurf/
+CLAUDE.md

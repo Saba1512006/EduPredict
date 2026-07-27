@@ -1,0 +1,3 @@
+full_name,email,temporary_password,analyst_id,department,status,access_scope,assigned_tasks,contact_number,start_date,profile_notes,notify_predictions,notify_datasets,notify_system
+Synthetic Analyst One,synthetic.analyst.one@example.invalid,DemoAnalyst@2026,AN-SYN-001,Computer Science,Active,department,Review retention reports,,2026-01-15,Synthetic demonstration account only,true,true,true
+Synthetic Analyst Two,synthetic.analyst.two@example.invalid,DemoAnalyst@2026,AN-SYN-002,Software Engineering,Active,all_authorized_datasets,Validate educational datasets,,2026-01-16,Synthetic demonstration account only,true,true,true

@@ -120,9 +120,3 @@ From `edupredict-frontend`:
 ```powershell
 npm run build
 ```
-
-
-## More
-
-The project with pictures: [sabasolves.com/projects/edupredict](https://sabasolves.com/projects/edupredict/)  
-Other work and contact: [sabasolves.com](https://sabasolves.com)
